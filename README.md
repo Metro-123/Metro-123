@@ -1,4 +1,4 @@
-# Hi, I'm Dare 👋
+# Hi, I'm Olajire Enoch 👋
 
 Welcome to my GitHub profile. I build developer tools, distributed systems, and
 interactive web applications — usually from first principles.
